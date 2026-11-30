@@ -1,0 +1,158 @@
+*{
+    margin:0;
+    padding:0;
+    text-decoration: none;
+    font-family: arial;
+    box-sizing: border-box;
+}
+header{
+    height:70px;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:18px 7px;
+}
+nav{
+    display:flex;
+    justify-content: space-between;
+    padding:22px 7px;
+    
+}
+.logo{
+    font-family:Georgia, 'Times New Roman', serif;
+    letter-spacing: 2px;
+    font-weight: bold;
+    color:#ab2d4b;
+}
+ .register a{
+padding: 12px;
+color:white;
+background-color:#da8a9c;
+margin-left:10px;
+font-size: 25px;
+border:1px solid #ccc;
+border-radius: 15px;
+}
+.register a:hover{
+    background-color: white;
+   color:#ab2d4b;
+}
+nav a{
+color:#ab2d4b;
+font-size: 25px;
+margin-left: 16px;
+font-weight: bold;
+}
+ nav a:hover{
+    text-decoration: underline;
+}
+
+ footer{
+    direction: ltr;
+    display: flex;
+    gap:40px;
+    align-items: center;
+    justify-content: center;
+    color:#da8a9c;
+    flex-wrap:wrap;
+     
+ }
+ footer a{
+    color:#da8a9c;
+   
+ }
+ footer a:hover{
+    font-weight: bold;
+ }
+ body{
+    height: auto;
+    min-height: 100vh;
+    background-color: #faebf3;
+}
+section p,section h3,section li,button{
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+section{
+
+    height:auto;
+    width:100%; 
+    padding:30px 20px;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap:15px;
+}
+.p1, .p2{
+    margin-bottom: 18px;
+    font-size: 25px;
+   
+}
+h3{
+    font-size: 37px;
+    margin-bottom: 10px;
+    text-align: center;
+}
+.ul{
+  font-size: 20px;
+  padding:40px; 
+  background-color:none;
+  border-radius: 18px;
+  box-shadow: 5px 10px 25px rgba(0,0,0,0.6);
+  margin-bottom: 22px;
+   
+}
+li{
+    color:#943047;
+}
+button{
+    padding:16px;
+    width:600px;
+    border:none;
+    border-radius:20px;
+    font-size: 30px;
+    color:white;
+    background-color: #e9a6b5;
+}
+button:hover{
+  background-color: #da8a9c;  
+}
+@media (max-width: 950px) {
+    header {
+        height: auto;             
+        flex-direction: column;   
+        gap: 15px;                
+        padding: 15px 10px;      
+    }
+
+    nav {
+        padding: 0;              
+        flex-wrap: wrap;          
+        justify-content: center;  
+        gap: 15px;  
+    }              
+
+    nav a, .register a {
+        font-size: 18px;         
+        margin-left: 0;           
+    }
+
+    .register {
+        display: flex;            
+        gap: 10px;                
+    }
+    button{
+        width:90%;
+        font-size: 20px;
+        padding:12px;
+    }
+    ul{
+        padding:20px;
+    }
+    .p1, .p2{
+        font-size: 18px;
+    }
+    h3{
+        font-size: 24px;
+    }
+}

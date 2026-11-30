@@ -1,0 +1,155 @@
+*{
+    margin:0;
+    padding:0;
+    text-decoration: none;
+    font-family: arial;
+    box-sizing: border-box;
+}
+body{
+    height: auto;
+    min-height: 100vh;
+     background-color: #faebf3;
+}
+header{
+    height:70px;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+    padding:18px 7px;
+}
+nav{
+    display:flex;
+    justify-content: space-between;
+    padding:22px 7px;
+    
+}
+.logo{
+    font-family:Georgia, 'Times New Roman', serif;
+    letter-spacing: 2px;
+    font-weight: bold;
+    color:#ab2d4b;
+}
+ .register a{
+padding: 12px;
+color:white;
+background-color:#da8a9c;
+margin-left:10px;
+font-size: 25px;
+border:1px solid #ccc;
+border-radius: 15px;
+}
+.register a:hover{
+    background-color: white;
+   color:#ab2d4b;
+}
+nav a{
+color:#ab2d4b;
+font-size: 25px;
+margin-left: 16px;
+font-weight: bold;
+}
+ nav a:hover{
+    text-decoration: underline;
+}
+@media (max-width: 950px) {
+    header {
+        height: auto;             
+        flex-direction: column;   
+        gap: 15px;                
+        padding: 15px 10px;      
+    }
+
+    nav {
+        padding: 0;              
+        flex-wrap: wrap;          
+        justify-content: center;  
+        gap: 15px;  
+    }              
+
+    nav a, .register a {
+        font-size: 18px;         
+        margin-left: 0;           
+    }
+
+    .register {
+        display: flex;            
+        gap: 10px;                
+    }
+}
+.shop-title {
+    text-align: center;
+    margin-top: 30px;
+    color: #ab2d4b;
+    font-family: Georgia, serif;
+}
+.c{
+    display: flex;
+    flex-wrap: wrap;             
+    justify-content:center;     
+    gap: 30px;                   
+    padding: 40px 20px;
+}
+.card img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;           
+    border-radius: 10px;
+}
+.card {
+    background-color: #faebf3;
+    width: 280px;                
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1); 
+    transition: 0.3s;        
+}
+.card:hover {
+    border: 2px solid #da8a9c;   /* ظهور إطار وردي ناعم حول الكرت */
+    background-color: #fff5f8;   /* تفتيح لون الخلفية للوردي الفاتح جداً */
+}
+.card h3 {
+    color: #ab2d4b;
+    font-size: 20px;
+    margin: 15px 0 10px 0;
+}
+
+
+.card .price {
+    font-size: 18px;
+    color: #555;
+    margin-bottom: 15px;
+    font-weight: bold;
+}
+
+
+ .card .buy-btn {
+    display: inline-block;
+    color: white;
+    background-color: #da8a9c;
+    padding: 10px 20px;
+    border-radius: 10px;
+    font-size: 16px;
+    text-decoration: none;
+}
+
+.card .buy-btn:hover {
+    background-color: #ab2d4b;
+}
+ footer{
+    direction: ltr;
+    display: flex;
+    gap:40px;
+    align-items: center;
+    justify-content: center;
+    color:#da8a9c;
+    flex-wrap:wrap;
+     
+ }
+ footer a{
+    color:#da8a9c;
+   
+ }
+ footer a:hover{
+    font-weight: bold;
+ }
